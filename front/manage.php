@@ -444,7 +444,7 @@ usort($assets, static function ($a, $b) {
                             name="keyword"
                             id="keyword"
                             value="<?php echo $escape($filter_keyword); ?>"
-                            placeholder="Tên, serial, mã tài sản..."
+                            placeholder="Tên, serial, mã tài sản (ezBook)..."
                         >
                     </div>
 
@@ -593,6 +593,7 @@ usort($assets, static function ($a, $b) {
                                     <th>Tên tài sản</th>
                                     <th>Loại</th>
                                     <th>Serial</th>
+                                    <th>Mã tài sản (ezBook)</th>
                                     <th>Người sử dụng</th>
                                     <th>Phòng ban của User</th>
                                     <th>Vị trí</th>
@@ -627,12 +628,10 @@ usort($assets, static function ($a, $b) {
 
                                         <td>
                                             <?php echo $escape($asset['serial']); ?>
-                                            <?php if ($asset['otherserial'] !== ''): ?>
-                                                <br>
-                                                <small>
-                                                    Mã khác: <?php echo $escape($asset['otherserial']); ?>
-                                                </small>
-                                            <?php endif; ?>
+                                        </td>
+
+                                        <td>
+                                            <?php echo $escape($asset['otherserial']); ?>
                                         </td>
 
                                         <td>

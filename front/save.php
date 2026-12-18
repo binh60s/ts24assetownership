@@ -22,6 +22,7 @@ $allowed_types = [
     'Peripheral',
     'Phone',
     'NetworkEquipment',
+    'PluginGenericobjectCcdcbanghe',
 ];
 
 $ownership_values = [

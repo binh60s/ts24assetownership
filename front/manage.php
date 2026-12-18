@@ -35,6 +35,7 @@ $asset_types = [
     'Peripheral'       => 'Thiết bị ngoại vi',
     'Phone'            => 'Điện thoại',
     'NetworkEquipment' => 'Thiết bị mạng',
+    'PluginGenericobjectCcdcbanghe' => 'Công Cụ Dụng Cụ',
 ];
 
 $ownership_options = [
